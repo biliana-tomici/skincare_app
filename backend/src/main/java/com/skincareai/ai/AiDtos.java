@@ -5,7 +5,7 @@ import java.util.List;
 import com.fasterxml.jackson.databind.PropertyNamingStrategies;
 import com.fasterxml.jackson.databind.annotation.JsonNaming;
 
-/** Wire format of the Python AI service (snake_case JSON). */
+/** Provider-independent data transfer objects for AI operations. */
 public final class AiDtos {
 
     private AiDtos() {

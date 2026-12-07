@@ -33,8 +33,12 @@ public record AppProperties(
     public record Storage(@NotBlank String uploadDir) {
     }
 
-    public record Ai(boolean mock, @NotBlank String baseUrl, @NotNull Duration connectTimeout,
-                     @NotNull Duration readTimeout, int chatHistoryLimit) {
+    public record Ai(
+            boolean mock,
+            String apiKey,
+            @NotBlank String model,
+            int chatHistoryLimit
+    ) {
     }
 
     public record Seed(boolean products) {

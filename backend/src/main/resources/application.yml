@@ -47,9 +47,8 @@ app:
     upload-dir: ${UPLOAD_DIR:./uploads}
   ai:
     mock: ${AI_MOCK:true}
-    base-url: ${AI_SERVICE_URL:http://localhost:8000}
-    connect-timeout: 5s
-    read-timeout: 60s
+    api-key: ${GEMINI_API_KEY:}
+    model: ${GEMINI_MODEL:gemini-3.8-flash}
     chat-history-limit: 20
   seed:
     products: true
