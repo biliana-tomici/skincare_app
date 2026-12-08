@@ -4,7 +4,7 @@ import { defineConfig, loadEnv } from 'vite'
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
   const backend = loadEnv(mode, process.cwd(), '').BACKEND_URL ?? 'http://localhost:8080'
-  const proxy = { target: backend, changeOrigin: false }
+    const proxy = { target: backend, changeOrigin: true }
 
   return {
     plugins: [react()],
