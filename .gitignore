@@ -1,4 +1,17 @@
+# Local environment files and secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets/
+credentials.json
+service-account.json
+
 .idea/
 .vscode/
 *.iml
@@ -6,3 +19,4 @@
 
 backend/target/
 backend/uploads/
+application.properties

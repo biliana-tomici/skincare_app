@@ -30,7 +30,10 @@ public record AppProperties(
     public record Admin(@NotBlank String email, @NotBlank String password, @NotBlank String displayName) {
     }
 
-    public record Storage(@NotBlank String uploadDir) {
+    public record Storage(@NotBlank String uploadDir, String cloudinaryUrl) {
+        public boolean cloudinaryEnabled() {
+            return cloudinaryUrl != null && !cloudinaryUrl.isBlank();
+        }
     }
 
     public record Ai(
