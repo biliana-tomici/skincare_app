@@ -5,8 +5,12 @@ spring:
     password:
 
 app:
+  jwt:
+    secret: c2tpbmNhcmUtdGVzdC1qd3Qta2V5LWF0LWxlYXN0LTMyLWJ5dGVzLWxvbmc=
   storage:
     upload-dir: ./target/test-uploads
+    # Tests must never use credentials imported from the developer's root .env.
+    cloudinary-url:
   ai:
     mock: true
   admin:

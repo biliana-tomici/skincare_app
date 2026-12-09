@@ -36,15 +36,16 @@ app:
   cors:
     allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173}
   jwt:
-    # Base64-encoded key, at least 256 bits. Override in every non-local environment.
-    secret: ${JWT_SECRET:c2tpbmNhcmUtYWktZGV2LXNlY3JldC1rZXktY2hhbmdlLW1lLWluLXByb2R1Y3Rpb24=}
+    # Base64-encoded key, at least 256 bits. Required outside the ignored local configuration.
+    secret: ${JWT_SECRET}
     expiration: ${JWT_EXPIRATION:24h}
   admin:
     email: ${ADMIN_EMAIL:admin@skincare.local}
-    password: ${ADMIN_PASSWORD:Admin123!}
+    password: ${ADMIN_PASSWORD}
     display-name: Administrator
   storage:
     upload-dir: ${UPLOAD_DIR:./uploads}
+    cloudinary-url: ${CLOUDINARY_URL:}
   ai:
     mock: ${AI_MOCK:true}
     api-key: ${GEMINI_API_KEY:}
